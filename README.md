@@ -1,25 +1,11 @@
-## Olá 👋
+## Hello! 👋
 
-Sou Francisco José, Estou atualmente graduando do **Interdisciplinar em Ciência e Tecnologia (C&T)** pela **Universidade Federal Rural do Semi-Árido (UFERSA)**.
+I'm Francisco José, an undergraduate student in **Science and Technology** at **Universidade Federal Rural do Semi-Árido (UFERSA)**.
 
-Tenho grande interesse em Ciências Exatas, Naturais e Tecnologias, com a capacidade de aprender rapidamente através do autodidatismo. Posso desenvolver em múltiplas *stacks*, incluindo:
-- Python3
-- HTML/CSS/JS
-- Node.js/Express
-- C/Assembly
+Passionate about Exact & Natural Sciences, and Technology, with the ability to learn quickly through self-directed study. I can develop across multiple stacks, including:
+- Python 3
+- JavaScript, HTML, and CSS
+- Node.js and Express
+- C and Assembly
 
-Sempre Aprendendo
-<!--
-**Frajoka/Frajoka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Always learning.
